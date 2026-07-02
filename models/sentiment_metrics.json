@@ -1,0 +1,96 @@
+{
+  "task": "sentiment_classification",
+  "best_model": "naive_bayes",
+  "cv_results": {
+    "naive_bayes": {
+      "cv_f1_macro_mean": 1.0,
+      "cv_f1_macro_std": 0.0
+    },
+    "logistic_regression": {
+      "cv_f1_macro_mean": 1.0,
+      "cv_f1_macro_std": 0.0
+    },
+    "svm": {
+      "cv_f1_macro_mean": 1.0,
+      "cv_f1_macro_std": 0.0
+    },
+    "random_forest": {
+      "cv_f1_macro_mean": 1.0,
+      "cv_f1_macro_std": 0.0
+    }
+  },
+  "test_f1_macro": 1.0,
+  "test_accuracy": 1.0,
+  "critical_class_f1": 1.0,
+  "classification_report": {
+    "Critical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 72.0
+    },
+    "Negative": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 228.0
+    },
+    "Neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 122.0
+    },
+    "Positive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 78.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 500.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 500.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      72,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      228,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      122,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      78
+    ]
+  ],
+  "labels": [
+    "Critical",
+    "Negative",
+    "Neutral",
+    "Positive"
+  ]
+}
